@@ -7,7 +7,7 @@
     "placeId": 114574503491412,
     "created": "2026-07-16",
     "updated": "2026-11-23",
-    "codesChecked": "2026-11-24",
+    "codesChecked": "2026-12-01",
     "visits": 61091155,
     "favorites": 263649,
     "ccu": 862,
@@ -16,6 +16,12 @@
     "discord": "https://discord.com/invite/animezero"
   },
   "codes": [
+    {
+      "code": "REBORN",
+      "reward": "Free rewards (not itemised by sources yet)",
+      "requirement": null,
+      "sources": 2
+    },
     {
       "code": "ZODIAC",
       "reward": "25 Trait Rerolls · 500 Gems · 25 Lucky Spins · 50,000 Coins",
