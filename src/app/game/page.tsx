@@ -39,6 +39,7 @@ export default function GamePage() {
         <a href={game.robloxUrl} target="_blank" rel="noopener" className="btn-ember mt-6">
           Open Anime Zero on Roblox
         </a>
+        <p className="mt-4">Before you spend Robux, compare pass prices in the <Link className="underline" href="/shop/">Anime Zero shop guide</Link>.</p>
       </header>
 
       <section className="grid gap-px overflow-hidden rounded-[var(--radius-container)] border rule bg-border sm:grid-cols-2 lg:grid-cols-4">

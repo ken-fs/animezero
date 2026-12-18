@@ -1,4 +1,16 @@
 {
+  "shop": {
+    "checked": "2026-12-18",
+    "source": "https://apis.roblox.com/game-passes/v1/universes/10512942223/game-passes?passView=Full&pageSize=100",
+    "passes": [
+      {"name":"Instant Spins","price":149,"details":"Skips summon and trait reroll animations. Works with Auto Spin and Auto Reroll."},
+      {"name":"VIP","price":499,"details":"No perks listed on Roblox."},
+      {"name":"2X Drop Rate","price":699,"details":"Roblox doesn’t specify which drops count."},
+      {"name":"2X Lucky Charm","price":799,"details":"Boosts every Lucky Spin. Pity counts stay the same."},
+      {"name":"VIP+","price":899,"details":"No perks listed on Roblox."}
+    ],
+    "luckySpinOdds": "Mythic goes from 14.5% to 25%. Arcane goes from 1.2% to 2.1%. LYTH goes from 1 in 8,301 to 1 in 4,801."
+  },
   "game": {
     "name": "Anime Zero",
     "title": "Anime Zero [RE-RUNS] 🎉",
