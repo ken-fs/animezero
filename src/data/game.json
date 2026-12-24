@@ -29,6 +29,12 @@
   },
   "codes": [
     {
+      "code": "HAPPYHOLIDAYS",
+      "reward": "25 Lucky Spins · 25 Trait Crystals · 500 Gems · 50,000 Coins",
+      "requirement": null,
+      "sources": 2
+    },
+    {
       "code": "WELCOMEBACK",
       "reward": "Free rewards (exact amounts unconfirmed)",
       "requirement": null,
