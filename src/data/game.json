@@ -13,12 +13,12 @@
   },
   "game": {
     "name": "Anime Zero",
-    "title": "Anime Zero [RE-RUNS] 🎉",
+    "title": "Anime Zero [UPDATE] 🌟",
     "developer": "Zero Studio (a Lyt Project)",
     "universeId": 10512942223,
     "placeId": 114574503491412,
     "created": "2026-07-16",
-    "updated": "2026-11-24",
+    "updated": "2026-12-24",
     "codesChecked": "2026-12-24",
     "visits": 61091155,
     "favorites": 263649,
@@ -28,6 +28,12 @@
     "discord": "https://discord.com/invite/animezero"
   },
   "codes": [
+    {
+      "code": "WELCOMEBACK",
+      "reward": "Free rewards (exact amounts unconfirmed)",
+      "requirement": null,
+      "sources": 2
+    },
     {
       "code": "REBORN",
       "reward": "Free rewards (not itemised by sources yet)",
